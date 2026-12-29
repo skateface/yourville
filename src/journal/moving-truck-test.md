@@ -1,0 +1,16 @@
+---
+layout: journal.njk
+title: The Moving Truck Test
+description: What happens on your first weekend in a new small town — or doesn't — tells you more about its actual character than anything you noticed while house-hunting.
+date: 2026-12-28
+---
+
+Every real estate listing shows you the town at its most composed: the staged porch, the daylight photos, the walk score. None of it tells you what happens on the Saturday the moving truck actually shows up. That's the test that's hard to fake, because by the time you're hauling boxes up a driveway, nobody's performing for a buyer anymore — they're just doing whatever they'd normally do when a stranger moves in next door.
+
+The version that holds up looks almost old-fashioned. Someone walks over before you've finished unloading, not with a casserole necessarily, but with a name, a phone number, and the kind of practical information that actually helps — which day the trash goes out, where the good hardware store is, who to call if the power flickers. The neighborhood has some kind of informal channel, a group text or a block email list, where your arrival gets mentioned before you've even introduced yourself to everyone. A week in, you already know which neighbor keeps an eye on packages and which one plows the shared stretch of driveway without being asked.
+
+The thinner version is quieter in a way that's easy to miss until you compare it to somewhere else. Nobody comes by, not out of unfriendliness exactly, but because the habit of noticing new neighbors has worn off along with a lot of other informal civic muscle. You figure out trash day by watching other people's cans. Introductions happen eventually, usually by accident, at the mailbox or the one grocery store, months after you'd have liked to know anyone. It's not hostile — it's just a town where the social infrastructure that used to handle this automatically has gone quiet, the same thinning-out you'd notice if you compared [a town's hardware store](/journal/hardware-store-test/) now to what old-timers say it used to be.
+
+It's worth weighing against what you're actually looking for. A [Family Hometown](/guides/best-small-towns-for-families/) usually earns its reputation right here — the whole pitch of that archetype falls apart a little if nobody shows up when a family actually arrives. A [Retirement Retreat](/guides/best-small-towns-for-retirees/) has even more riding on it, since the whole value of slowing down somewhere new depends on not spending the first year as a stranger. A [Remote Work Haven](/guides/best-small-towns-for-remote-workers/) is the one place this matters least in the traditional sense — plenty of people there are also new, working odd hours, and building their social life through a coworking space instead of a street — so don't read a quiet driveway as a verdict on the whole town before you've checked which kind of place you actually moved into.
+
+There's no way to run this test from a listing page; you mostly hear about it secondhand, from someone who already made the move, or you find out the hard way once the truck's gone. If you haven't settled on a town yet, [the quiz](/quiz/) is the better place to start than guessing at this from the outside.
