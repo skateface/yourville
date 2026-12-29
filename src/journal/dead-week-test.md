@@ -1,0 +1,16 @@
+---
+layout: journal.njk
+title: The Dead Week Test
+description: The quiet, half-closed stretch between Christmas and New Year's is an underrated way to judge what a small town is actually like once the performance stops.
+date: 2026-12-21
+---
+
+Every town has a version of this week — the stretch between Christmas and New Year's when half the stores post handwritten "back on the 2nd" signs, the out-of-town relatives have mostly gone home, and nobody's quite sure what day it is. Nothing's really open and nothing's really closed; the whole place just idles. It's an easy week to overlook if you're sizing up a town, because it looks like an absence of information. Actually sit in it for a few days and it tells you a surprising amount, precisely because there's no event to perform for.
+
+The version that holds up has its own low-key rhythm. The diner's still open, maybe on shortened hours, and it's where you'll find the handful of people who never really left — the guy who runs the hardware store catching up with the retired teacher two stools down, both of them clearly glad to have somewhere to be. The library stays open on something close to its normal schedule, because somebody on staff decided the kids home from school for two weeks straight needed a place to go that wasn't the house. A walk down Main Street still has a few lit windows even with half the shops dark, and the ones that are open seem to actually want to be — nobody's resentfully minding a register they'd rather have closed.
+
+The thinner version shows up fast once you're looking for it. Everything shutters at once, with no real logic to who's open and who isn't, because there was never much connecting the businesses to each other beyond sharing a street. The diner closes for the whole week rather than staying open for the dozen regulars who'd show up. The library cuts back to nothing because nobody budgeted for a staffed "dead week," and the kids who'd use it are stuck watching the one open gas station instead. It's the same thinning you'd notice checking [a town's local newspaper](/journal/local-newspaper-test/) — the place that has nothing to say in its quietest week is usually the place that has nothing to say most other weeks either, once you strip out the festivals built to paper over it.
+
+It reads differently depending on what you're weighing a town for. A [Remote Work Haven](/guides/best-small-towns-for-remote-workers/) with a coffee shop that just closes for ten straight days is a real problem if you're still working through the holidays and counting on it. A [Retirement Retreat](/guides/best-small-towns-for-retirees/), on the other hand, often does its best version of itself right now — this is the pace of life it's selling year-round, not a slow week but an ordinary one, and a town that's genuinely built for ease won't feel any different in this stretch than in July.
+
+There's no itinerary for checking this one — you mostly just have to be in a town during a slow week and notice whether it still feels inhabited. If you're not there yet, [the quiz](/quiz/) is still the faster way to narrow down which kind of slow you're actually looking for, and [the snow day test](/journal/snow-day-test/) is a decent stand-in if winter gives you one before the holidays do.
